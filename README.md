@@ -1,0 +1,139 @@
+# مكتبة allure_pytest_bdd للغة APL
+
+مكتبة allure_pytest_bdd للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `allure_pytest_bdd`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل allure_pytest_bdd
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد allure_pytest_bdd
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `allure_pytest_bdd`، فلازم تكون متسطبة:
+
+```
+pip install allure-pytest-bdd
+```
+
+## الكلمات اللي بتضيفها
+
+**109 عنصراً عربياً** (الدوال: 95، الثوابت: 14).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_أضف_باراميتير` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.add_parameter` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_أضف_تيتل` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.add_title` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_أضف_ديسكريبتيون` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.add_description` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_أضف_ديسكريبتيون_هتمل` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.add_description_html` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_أضف_لابيل` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.add_label` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_أضف_لينك` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.add_link` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_إيقاف_ستيب` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.stop_step` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_اتاتش_بيانات` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.attach_data` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_اتاتش_ملف` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.attach_file` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_بدء_ستيب` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.start_step` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_جلوبال_اتاتش_بيانات` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.global_attach_data` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_جلوبال_اتاتش_ملف` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.global_attach_file` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_جلوبال_خطأ` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.global_error` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_ديكورات_اس_تيتل` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.decorate_as_title` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_ديكورات_اس_ديسكريبتيون` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.decorate_as_description` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_ديكورات_اس_ديسكريبتيون_هتمل` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.decorate_as_description_html` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_ديكورات_اس_لابيل` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.decorate_as_label` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_بيتيست_بد_ابي_هوكس_ديكورات_اس_لينك` | `allure_pytest_bdd.allure_api_listener.AllurePytestBddApiHooks.decorate_as_link` | دالة |
+| `الور_بيتيست_بد_بلوجين_بيتيست_ادوبتيون` | `allure_pytest_bdd.plugin.pytest_addoption` | دالة |
+| `الور_بيتيست_بد_بلوجين_بيتيست_كونفيجور` | `allure_pytest_bdd.plugin.pytest_configure` | دالة |
+| `الور_بيتيست_بد_بلوجين_ريجيستير_ماركس` | `allure_pytest_bdd.plugin.register_marks` | دالة |
+| `الور_بيتيست_بد_بلوجين_كلينوب_فاكتوري` | `allure_pytest_bdd.plugin.cleanup_factory` | دالة |
+| `الور_بيتيست_بد_بيتيست_بد_ليستينير_بيتيست_BDD_ليستينير` | `allure_pytest_bdd.pytest_bdd_listener.PytestBDDListener` | دالة |
+| `الور_بيتيست_بد_بيتيست_بد_ليستينير_بيتيست_BDD_ليستينير_بيتيست_بد_بعد_ستيب` | `allure_pytest_bdd.pytest_bdd_listener.PytestBDDListener.pytest_bdd_after_step` | دالة |
+| `الور_بيتيست_بد_بيتيست_بد_ليستينير_بيتيست_BDD_ليستينير_بيتيست_بد_بعد_سيناريو` | `allure_pytest_bdd.pytest_bdd_listener.PytestBDDListener.pytest_bdd_after_scenario` | دالة |
+| `الور_بيتيست_بد_بيتيست_بد_ليستينير_بيتيست_BDD_ليستينير_بيتيست_بد_ستيب_خطأ` | `allure_pytest_bdd.pytest_bdd_listener.PytestBDDListener.pytest_bdd_step_error` | دالة |
+| `الور_بيتيست_بد_بيتيست_بد_ليستينير_بيتيست_BDD_ليستينير_بيتيست_بد_ستيب_فونك_لوكوب_خطأ` | `allure_pytest_bdd.pytest_bdd_listener.PytestBDDListener.pytest_bdd_step_func_lookup_error` | دالة |
+| `الور_بيتيست_بد_بيتيست_بد_ليستينير_بيتيست_BDD_ليستينير_بيتيست_بد_قبل_ستيب` | `allure_pytest_bdd.pytest_bdd_listener.PytestBDDListener.pytest_bdd_before_step` | دالة |
+| `الور_بيتيست_بد_بيتيست_بد_ليستينير_بيتيست_BDD_ليستينير_بيتيست_بد_قبل_ستيب_استدعاء` | `allure_pytest_bdd.pytest_bdd_listener.PytestBDDListener.pytest_bdd_before_step_call` | دالة |
+| `الور_بيتيست_بد_بيتيست_بد_ليستينير_بيتيست_BDD_ليستينير_بيتيست_بد_قبل_سيناريو` | `allure_pytest_bdd.pytest_bdd_listener.PytestBDDListener.pytest_bdd_before_scenario` | دالة |
+| `الور_بيتيست_بد_بيتيست_بد_ليستينير_بيتيست_BDD_ليستينير_بيتيست_رونتيست_ماكيريبورت` | `allure_pytest_bdd.pytest_bdd_listener.PytestBDDListener.pytest_runtest_makereport` | دالة |
+| `الور_بيتيست_بد_ستوراج_الور_بيتيست_بد_تيست_بيانات` | `allure_pytest_bdd.storage.AllurePytestBddTestData` | دالة |
+| `الور_بيتيست_بد_ستوراج_جلب_تيست_بيانات` | `allure_pytest_bdd.storage.get_test_data` | دالة |
+| `الور_بيتيست_بد_ستوراج_جلب_سافيد_بارامس` | `allure_pytest_bdd.storage.get_saved_params` | دالة |
+| `الور_بيتيست_بد_ستوراج_ساف_تيست_بيانات` | `allure_pytest_bdd.storage.save_test_data` | دالة |
+| `الور_بيتيست_بد_ستوراج_ساف_ريبورتيد_ستيب` | `allure_pytest_bdd.storage.save_reported_step` | دالة |
+| `الور_بيتيست_بد_ستوراج_ساف_يكسينفو` | `allure_pytest_bdd.storage.save_excinfo` | دالة |
+| `الور_بيتيست_بد_ستيبس_أضف_ستيب_باراميتيرس` | `allure_pytest_bdd.steps.add_step_parameters` | دالة |
+| `الور_بيتيست_بد_ستيبس_إيقاف_ستيب` | `allure_pytest_bdd.steps.stop_step` | دالة |
+| `الور_بيتيست_بد_ستيبس_إيقاف_غيركين_ستيب` | `allure_pytest_bdd.steps.stop_gherkin_step` | دالة |
+| `الور_بيتيست_بد_ستيبس_بدء_ستيب` | `allure_pytest_bdd.steps.start_step` | دالة |
+| `الور_بيتيست_بد_ستيبس_بدء_غيركين_ستيب` | `allure_pytest_bdd.steps.start_gherkin_step` | دالة |
+| `الور_بيتيست_بد_ستيبس_بروسيس_غيركين_ستيب_ارجس` | `allure_pytest_bdd.steps.process_gherkin_step_args` | دالة |
+| `الور_بيتيست_بد_ستيبس_تري_اتاتش_داتاتابل` | `allure_pytest_bdd.steps.try_attach_datatable` | دالة |
+| `الور_بيتيست_بد_ستيبس_تري_اتاتش_دوكسترينج` | `allure_pytest_bdd.steps.try_attach_docstring` | دالة |
+| `الور_بيتيست_بد_ستيبس_جلب_الور_تيتل_من_ستيب` | `allure_pytest_bdd.steps.get_allure_title_of_step` | دالة |
+| `الور_بيتيست_بد_ستيبس_جلب_ستيب_اسم` | `allure_pytest_bdd.steps.get_step_name` | دالة |
+| `الور_بيتيست_بد_ستيبس_جلب_ستيب_ويد` | `allure_pytest_bdd.steps.get_step_uuid` | دالة |
+| `الور_بيتيست_بد_ستيبس_حدّث_ستيب_اسم` | `allure_pytest_bdd.steps.update_step_name` | دالة |
+| `الور_بيتيست_بد_ستيبس_ريبورت_ريمينينج_ستيبس` | `allure_pytest_bdd.steps.report_remaining_steps` | دالة |
+| `الور_بيتيست_بد_ستيبس_ريبورت_ونديفينيد_ستيب` | `allure_pytest_bdd.steps.report_undefined_step` | دالة |
+| `الور_بيتيست_بد_ستيبس_هل_داتاتابل` | `allure_pytest_bdd.steps.is_datatable` | دالة |
+| `الور_بيتيست_بد_ستيبس_ينسور_غيركين_ستيب_ريبورتيد` | `allure_pytest_bdd.steps.ensure_gherkin_step_reported` | دالة |
+| `الور_بيتيست_بد_وتيلس_ابلي_لينك_باتيرن` | `allure_pytest_bdd.utils.apply_link_pattern` | دالة |
+| `الور_بيتيست_بد_وتيلس_اتاتش_بيانات` | `allure_pytest_bdd.utils.attach_data` | دالة |
+| `الور_بيتيست_بد_وتيلس_اتاتش_ملف` | `allure_pytest_bdd.utils.attach_file` | دالة |
+| `الور_بيتيست_بد_وتيلس_بوست_بروسيس_تيست_نتيجة` | `allure_pytest_bdd.utils.post_process_test_result` | دالة |
+| `الور_بيتيست_بد_وتيلس_تكرار_افتراضي_لابيلس` | `allure_pytest_bdd.utils.iter_default_labels` | دالة |
+| `الور_بيتيست_بد_وتيلس_تكرار_بيتيست_تاجس` | `allure_pytest_bdd.utils.iter_pytest_tags` | دالة |
+| `الور_بيتيست_بد_وتيلس_تكرار_بيتيست_لابيلس` | `allure_pytest_bdd.utils.iter_pytest_labels` | دالة |
+| `الور_بيتيست_بد_وتيلس_تكرار_كل_لابيلس` | `allure_pytest_bdd.utils.iter_all_labels` | دالة |
+| `الور_بيتيست_بد_وتيلس_تكرار_كل_لينكس` | `allure_pytest_bdd.utils.iter_all_links` | دالة |
+| `الور_بيتيست_بد_وتيلس_تكرار_لابيل_قيم` | `allure_pytest_bdd.utils.iter_label_values` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_الور_تيتل` | `allure_pytest_bdd.utils.get_allure_title` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_الور_تيتل_من_تيست` | `allure_pytest_bdd.utils.get_allure_title_of_test` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_الور_ديسكريبتيون` | `allure_pytest_bdd.utils.get_allure_description` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_الور_ديسكريبتيون_هتمل` | `allure_pytest_bdd.utils.get_allure_description_html` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_الور_لابيلس` | `allure_pytest_bdd.utils.get_allure_labels` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_الور_لينكس` | `allure_pytest_bdd.utils.get_allure_links` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_اوتلين_بارامس` | `allure_pytest_bdd.utils.get_outline_params` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_بيتيست_بارامس` | `allure_pytest_bdd.utils.get_pytest_params` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_بيتيست_ريبورت_ستاتوس` | `allure_pytest_bdd.utils.get_pytest_report_status` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_تيتل_مسار` | `allure_pytest_bdd.utils.get_title_path` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_تيست_اسم` | `allure_pytest_bdd.utils.get_test_name` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_روتدير` | `allure_pytest_bdd.utils.get_rootdir` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_ستاتوس` | `allure_pytest_bdd.utils.get_status` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_ستاتوس_ديتيلس` | `allure_pytest_bdd.utils.get_status_details` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_سيناريو_ستاتوس_ديتيلس` | `allure_pytest_bdd.utils.get_scenario_status_details` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_فول_اسم` | `allure_pytest_bdd.utils.get_full_name` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_لينك_باتيرنس` | `allure_pytest_bdd.utils.get_link_patterns` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_ماركير_قيمة` | `allure_pytest_bdd.utils.get_marker_value` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلب_هيستوري_يد` | `allure_pytest_bdd.utils.get_history_id` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلوبال_اتاتش_بيانات` | `allure_pytest_bdd.utils.global_attach_data` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلوبال_اتاتش_ملف` | `allure_pytest_bdd.utils.global_attach_file` | دالة |
+| `الور_بيتيست_بد_وتيلس_جلوبال_خطأ` | `allure_pytest_bdd.utils.global_error` | دالة |
+| `الور_بيتيست_بد_وتيلس_شاولد_كونفيرت_مارك_إلى_تاج` | `allure_pytest_bdd.utils.should_convert_mark_to_tag` | دالة |
+| `الور_بيتيست_بد_وتيلس_فورمات_كسف` | `allure_pytest_bdd.utils.format_csv` | دالة |
+| `الور_بيتيست_بد_وتيلس_كونفيرت_بارامس` | `allure_pytest_bdd.utils.convert_params` | دالة |
+| `الور_بيتيست_بد_وتيلس_كونفيرت_لابيلس` | `allure_pytest_bdd.utils.convert_labels` | دالة |
+| `الور_بيتيست_بد_وتيلس_كونفيرت_لينكس` | `allure_pytest_bdd.utils.convert_links` | دالة |
+| `الور_بيتيست_بد_وتيلس_هل_رونتيم_كسفيل` | `allure_pytest_bdd.utils.is_runtime_xfail` | دالة |
+| `الور_بيتيست_بد_وتيلس_هل_ورل` | `allure_pytest_bdd.utils.is_url` | دالة |
+| `الور_بيتيست_بد_وتيلس_يكستراكت_ديسكريبتيون` | `allure_pytest_bdd.utils.extract_description` | دالة |
+| `الور_بيتيست_بد_وتيلس_ينتيربولات` | `allure_pytest_bdd.utils.interpolate` | دالة |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_LABEL_MARK` | `allure_pytest_bdd.allure_api_listener.ALLURE_LABEL_MARK` | ثابت |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_LINK_MARK` | `allure_pytest_bdd.allure_api_listener.ALLURE_LINK_MARK` | ثابت |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_TITLE_ATTR` | `allure_pytest_bdd.allure_api_listener.ALLURE_TITLE_ATTR` | ثابت |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_ديسكريبتيون_HTML_MARK` | `allure_pytest_bdd.allure_api_listener.ALLURE_DESCRIPTION_HTML_MARK` | ثابت |
+| `الور_بيتيست_بد_الور_ابي_ليستينير_الور_ديسكريبتيون_MARK` | `allure_pytest_bdd.allure_api_listener.ALLURE_DESCRIPTION_MARK` | ثابت |
+| `الور_بيتيست_بد_بلوجين_الور_LABEL_MARK` | `allure_pytest_bdd.plugin.ALLURE_LABEL_MARK` | ثابت |
+| `الور_بيتيست_بد_بلوجين_الور_LINK_MARK` | `allure_pytest_bdd.plugin.ALLURE_LINK_MARK` | ثابت |
+| `الور_بيتيست_بد_بلوجين_الور_ديسكريبتيون_HTML_MARK` | `allure_pytest_bdd.plugin.ALLURE_DESCRIPTION_HTML_MARK` | ثابت |
+| `الور_بيتيست_بد_بلوجين_الور_ديسكريبتيون_MARK` | `allure_pytest_bdd.plugin.ALLURE_DESCRIPTION_MARK` | ثابت |
+| `الور_بيتيست_بد_وتيلس_الور_LABEL_MARK` | `allure_pytest_bdd.utils.ALLURE_LABEL_MARK` | ثابت |
+| `الور_بيتيست_بد_وتيلس_الور_LINK_MARK` | `allure_pytest_bdd.utils.ALLURE_LINK_MARK` | ثابت |
+| `الور_بيتيست_بد_وتيلس_الور_TITLE_ATTR` | `allure_pytest_bdd.utils.ALLURE_TITLE_ATTR` | ثابت |
+| `الور_بيتيست_بد_وتيلس_الور_ديسكريبتيون_HTML_MARK` | `allure_pytest_bdd.utils.ALLURE_DESCRIPTION_HTML_MARK` | ثابت |
+| `الور_بيتيست_بد_وتيلس_الور_ديسكريبتيون_MARK` | `allure_pytest_bdd.utils.ALLURE_DESCRIPTION_MARK` | ثابت |
