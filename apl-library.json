@@ -1,20 +1,20 @@
 {
-  "name": "allure_pytest_bdd",
-  "package": "allure-pytest-bdd",
-  "version": "1.0.0",
-  "title": "مكتبة allure_pytest_bdd — مكتبة allure_pytest_bdd للغة APL للغة APL",
-  "description": "مكتبة allure_pytest_bdd للغة APL. كلمات عربية للغة APL تلف حزمة allure_pytest_bdd.",
-  "entry": "allure_pytest_bdd_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "allure-pytest-bdd"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "allure_pytest_bdd"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-allure_pytest_bdd"
+ "name": "allure_pytest_bdd",
+ "package": "allure-pytest-bdd",
+ "version": "1.0.0",
+ "title": "مكتبة allure_pytest_bdd للغة APL",
+ "description": "مكتبة allure_pytest_bdd للغة APL. كلمات عربية للغة APL تلف حزمة allure_pytest_bdd.",
+ "entry": "allure_pytest_bdd_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "allure-pytest-bdd"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "allure_pytest_bdd"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-allure_pytest_bdd"
 }
